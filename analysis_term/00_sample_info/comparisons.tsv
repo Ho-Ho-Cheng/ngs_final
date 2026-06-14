@@ -1,0 +1,4 @@
+comparison_id	cell_line	drug	normal_sample	tumor_sample	normal_bam	tumor_bam
+T47D_doxR_vs_parent	T47D	doxorubicin	T47D_parent	T47D_doxR	/work/u7862780/result/analysis_term/01_ALN/T47D_parent/T47D_parent.sorted.markdup.bam	/work/u7862780/result/analysis_term/01_ALN/T47D_doxR/T47D_doxR.sorted.markdup.bam
+JIMT1_doxR_vs_parent	JIMT1	doxorubicin	JIMT1_parent	JIMT1_doxR	/work/u7862780/result/analysis_term/01_ALN/JIMT1_parent/JIMT1_parent.sorted.markdup.bam	/work/u7862780/result/analysis_term/01_ALN/JIMT1_doxR/JIMT1_doxR.sorted.markdup.bam
+MDAMB231_doxR_vs_parent	MDAMB231	doxorubicin	MDAMB231_parent	MDAMB231_doxR	/work/u7862780/result/analysis_term/01_ALN/MDAMB231_parent/MDAMB231_parent.sorted.markdup.bam	/work/u7862780/result/analysis_term/01_ALN/MDAMB231_doxR/MDAMB231_doxR.sorted.markdup.bam

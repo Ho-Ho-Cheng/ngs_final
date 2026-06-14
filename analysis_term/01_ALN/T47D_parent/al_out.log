@@ -1,0 +1,13 @@
+[01_ALN] Sample: T47D_parent
+Start: 2026-05-19 21:11:32
+BWA-MEM: Start 2026-05-19 21:11:33
+BWA-MEM: Done 2026-05-19 22:52:17
+samtools view: Start 2026-05-19 22:52:17
+samtools view: Done 2026-05-19 22:57:01
+samtools sort: Start 2026-05-19 22:57:01
+samtools sort: Done 2026-05-19 23:03:13
+samtools index: Start 2026-05-19 23:03:13
+samtools index: Done 2026-05-19 23:03:32
+MarkDuplicates: Start 2026-05-19 23:03:32
+MarkDuplicates: Done 2026-05-19 23:22:19
+Finished: 2026-05-19 23:22:19

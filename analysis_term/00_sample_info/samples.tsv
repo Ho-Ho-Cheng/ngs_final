@@ -1,0 +1,7 @@
+sample_id	cell_line	status	drug	srr	fastq_R1	fastq_R2
+T47D_parent	T47D	parent	NA	SRR33139364	/work/u7862780/result/fastq_term/fastq/SRR33139364_1.fastq.gz	/work/u7862780/result/fastq_term/fastq/SRR33139364_2.fastq.gz
+T47D_doxR	T47D	doxR	doxorubicin	SRR33139363	/work/u7862780/result/fastq_term/fastq/SRR33139363_1.fastq.gz	/work/u7862780/result/fastq_term/fastq/SRR33139363_2.fastq.gz
+JIMT1_parent	JIMT1	parent	NA	SRR33139367	/work/u7862780/result/fastq_term/fastq/SRR33139367_1.fastq.gz	/work/u7862780/result/fastq_term/fastq/SRR33139367_2.fastq.gz
+JIMT1_doxR	JIMT1	doxR	doxorubicin	SRR33139366	/work/u7862780/result/fastq_term/fastq/SRR33139366_1.fastq.gz	/work/u7862780/result/fastq_term/fastq/SRR33139366_2.fastq.gz
+MDAMB231_parent	MDAMB231	parent	NA	SRR33139370	/work/u7862780/result/fastq_term/fastq/SRR33139370_1.fastq.gz	/work/u7862780/result/fastq_term/fastq/SRR33139370_2.fastq.gz
+MDAMB231_doxR	MDAMB231	doxR	doxorubicin	SRR33139369	/work/u7862780/result/fastq_term/fastq/SRR33139369_1.fastq.gz	/work/u7862780/result/fastq_term/fastq/SRR33139369_2.fastq.gz

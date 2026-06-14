@@ -1,0 +1,135 @@
+
+echo "[04_VEP_M2] Comparison: MDAMB231_doxR_vs_parent"
++ echo '[04_VEP_M2] Comparison: MDAMB231_doxR_vs_parent'
+echo "Start: $(date '+%Y-%m-%d %H:%M:%S')"
+++ date '+%Y-%m-%d %H:%M:%S'
++ echo 'Start: 2026-05-20 11:47:03'
+
+# --- Paths ---
+comparison_id=MDAMB231_doxR_vs_parent
++ comparison_id=MDAMB231_doxR_vs_parent
+INPUT_VCF=/work/u7862780/result/analysis_term/03_FilterMutectCalls/MDAMB231_doxR_vs_parent/MDAMB231_doxR_vs_parent.filtered.M2.vcf.gz
++ INPUT_VCF=/work/u7862780/result/analysis_term/03_FilterMutectCalls/MDAMB231_doxR_vs_parent/MDAMB231_doxR_vs_parent.filtered.M2.vcf.gz
+OUT_DIR=/work/u7862780/result/analysis_term/04_VEP_M2/MDAMB231_doxR_vs_parent
++ OUT_DIR=/work/u7862780/result/analysis_term/04_VEP_M2/MDAMB231_doxR_vs_parent
+
+VEP_PATH=/opt/ohpc/Taiwania3/pkg/biology/Ensembl-VEP/ensembl-vep/vep
++ VEP_PATH=/opt/ohpc/Taiwania3/pkg/biology/Ensembl-VEP/ensembl-vep/vep
+VEP_CACHE_DIR=/opt/ohpc/Taiwania3/pkg/biology/DATABASE/VEP/Cache
++ VEP_CACHE_DIR=/opt/ohpc/Taiwania3/pkg/biology/DATABASE/VEP/Cache
+VEP_FASTA=/opt/ohpc/Taiwania3/pkg/biology/reference/Homo_sapiens/GATK/hg38/Homo_sapiens_assembly38.fasta
++ VEP_FASTA=/opt/ohpc/Taiwania3/pkg/biology/reference/Homo_sapiens/GATK/hg38/Homo_sapiens_assembly38.fasta
+BCFTOOLS=/opt/ohpc/Taiwania3/pkg/biology/BCFtools/bcftools_v1.13/bin/bcftools
++ BCFTOOLS=/opt/ohpc/Taiwania3/pkg/biology/BCFtools/bcftools_v1.13/bin/bcftools
+
+cd ${OUT_DIR}
++ cd /work/u7862780/result/analysis_term/04_VEP_M2/MDAMB231_doxR_vs_parent
+
+# --- Modules (from vep_M2.sh) ---
+module load biology
++ module load biology
++ '[' -z '' ']'
++ case "$-" in
++ __lmod_sh_dbg=vx
++ '[' -n vx ']'
++ set +vx
+Shell debugging temporarily silenced: export LMOD_SH_DBG_ON=1 for Lmod's output
+Shell debugging restarted
++ unset __lmod_sh_dbg
++ return 0
+module load Perl/5.28.1
++ module load Perl/5.28.1
++ '[' -z '' ']'
++ case "$-" in
++ __lmod_sh_dbg=vx
++ '[' -n vx ']'
++ set +vx
+Shell debugging temporarily silenced: export LMOD_SH_DBG_ON=1 for Lmod's output
+Shell debugging restarted
++ unset __lmod_sh_dbg
++ return 0
+module load old-module pkg/Anaconda3
++ module load old-module pkg/Anaconda3
++ '[' -z '' ']'
++ case "$-" in
++ __lmod_sh_dbg=vx
++ '[' -n vx ']'
++ set +vx
+Shell debugging temporarily silenced: export LMOD_SH_DBG_ON=1 for Lmod's output
+Shell debugging restarted
++ unset __lmod_sh_dbg
++ return 0
+export PATH=${PATH}:/opt/ohpc/Taiwania3/pkg/biology/HTSLIB/htslib_v1.13/bin:/opt/ohpc/Taiwania3/pkg/biology/SAMTOOLS/samtools_v1.15.1/bin
++ export PATH=/opt/ohpc/Taiwania3/pkg/anaconda3/bin:/opt/ohpc/Taiwania3/pkg/anaconda3/condabin:/opt/ohpc/Taiwania3/pkg/biology/Perl/Perl_v5.28.1/bin:/usr/bin:/home/u7862780/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/bin/remote-cli:/home/u7862780/.local/bin:/home/u7862780/bin:/usr/local/bin:/usr/local/sbin:/usr/sbin:/opt/thinlinc/bin:/opt/ohpc/Taiwania3/pkg/biology/HTSLIB/htslib_v1.13/bin:/opt/ohpc/Taiwania3/pkg/biology/SAMTOOLS/samtools_v1.15.1/bin
++ PATH=/opt/ohpc/Taiwania3/pkg/anaconda3/bin:/opt/ohpc/Taiwania3/pkg/anaconda3/condabin:/opt/ohpc/Taiwania3/pkg/biology/Perl/Perl_v5.28.1/bin:/usr/bin:/home/u7862780/.vscode-server/cli/servers/Stable-4949701c880d4bdb949e3c0e6b400288da7f474b/server/bin/remote-cli:/home/u7862780/.local/bin:/home/u7862780/bin:/usr/local/bin:/usr/local/sbin:/usr/sbin:/opt/thinlinc/bin:/opt/ohpc/Taiwania3/pkg/biology/HTSLIB/htslib_v1.13/bin:/opt/ohpc/Taiwania3/pkg/biology/SAMTOOLS/samtools_v1.15.1/bin
+
+# --- bcftools norm: split multiallelic sites ---
+echo "bcftools norm: Start $(date '+%Y-%m-%d %H:%M:%S')"
+++ date '+%Y-%m-%d %H:%M:%S'
++ echo 'bcftools norm: Start 2026-05-20 11:47:04'
+${BCFTOOLS} norm -m -any ${INPUT_VCF} \
+    -Oz \
+    -o ${OUT_DIR}/${comparison_id}.normed.M2.vcf.gz
++ /opt/ohpc/Taiwania3/pkg/biology/BCFtools/bcftools_v1.13/bin/bcftools norm -m -any /work/u7862780/result/analysis_term/03_FilterMutectCalls/MDAMB231_doxR_vs_parent/MDAMB231_doxR_vs_parent.filtered.M2.vcf.gz -Oz -o /work/u7862780/result/analysis_term/04_VEP_M2/MDAMB231_doxR_vs_parent/MDAMB231_doxR_vs_parent.normed.M2.vcf.gz
+Lines   total/split/realigned/skipped:	15082/2533/0/0
+${BCFTOOLS} index -t -f ${OUT_DIR}/${comparison_id}.normed.M2.vcf.gz
++ /opt/ohpc/Taiwania3/pkg/biology/BCFtools/bcftools_v1.13/bin/bcftools index -t -f /work/u7862780/result/analysis_term/04_VEP_M2/MDAMB231_doxR_vs_parent/MDAMB231_doxR_vs_parent.normed.M2.vcf.gz
+echo "bcftools norm: Done $(date '+%Y-%m-%d %H:%M:%S')"
+++ date '+%Y-%m-%d %H:%M:%S'
++ echo 'bcftools norm: Done 2026-05-20 11:47:04'
+# Output: MDAMB231_doxR_vs_parent.normed.M2.vcf.gz[.tbi]
+
+# --- VEP annotation ---
+echo "VEP: Start $(date '+%Y-%m-%d %H:%M:%S')"
+++ date '+%Y-%m-%d %H:%M:%S'
++ echo 'VEP: Start 2026-05-20 11:47:04'
+${VEP_PATH} --cache --offline \
+    --cache_version 108 \
+    --dir_cache ${VEP_CACHE_DIR} \
+    --assembly GRCh38 \
+    --fasta ${VEP_FASTA} \
+    --fork 2 \
+    -i ${OUT_DIR}/${comparison_id}.normed.M2.vcf.gz \
+    --check_existing \
+    --af_gnomade \
+    --af_gnomadg \
+    --hgvs \
+    --sift b \
+    --polyphen b \
+    --symbol \
+    --vcf \
+    -o ${OUT_DIR}/${comparison_id}.vep.vcf \
+    --force_overwrite
++ /opt/ohpc/Taiwania3/pkg/biology/Ensembl-VEP/ensembl-vep/vep --cache --offline --cache_version 108 --dir_cache /opt/ohpc/Taiwania3/pkg/biology/DATABASE/VEP/Cache --assembly GRCh38 --fasta /opt/ohpc/Taiwania3/pkg/biology/reference/Homo_sapiens/GATK/hg38/Homo_sapiens_assembly38.fasta --fork 2 -i /work/u7862780/result/analysis_term/04_VEP_M2/MDAMB231_doxR_vs_parent/MDAMB231_doxR_vs_parent.normed.M2.vcf.gz --check_existing --af_gnomade --af_gnomadg --hgvs --sift b --polyphen b --symbol --vcf -o /work/u7862780/result/analysis_term/04_VEP_M2/MDAMB231_doxR_vs_parent/MDAMB231_doxR_vs_parent.vep.vcf --force_overwrite
+echo "VEP: Done $(date '+%Y-%m-%d %H:%M:%S')"
+++ date '+%Y-%m-%d %H:%M:%S'
++ echo 'VEP: Done 2026-05-20 11:48:57'
+# Output: MDAMB231_doxR_vs_parent.vep.vcf
+
+# --- Generate full TSV (all VEP fields; Step 05 Python will select columns) ---
+echo "TSV generation: Start $(date '+%Y-%m-%d %H:%M:%S')"
+++ date '+%Y-%m-%d %H:%M:%S'
++ echo 'TSV generation: Start 2026-05-20 11:48:57'
+echo -e "CHROM\tPOS\tREF\tALT\tFILTER\tDP\t$(${BCFTOOLS} +split-vep -l ${OUT_DIR}/${comparison_id}.vep.vcf | cut -f 2 | tr '\n' '\t' | sed 's/\t$//')" \
+    > ${OUT_DIR}/${comparison_id}.vep.tsv
+++ /opt/ohpc/Taiwania3/pkg/biology/BCFtools/bcftools_v1.13/bin/bcftools +split-vep -l /work/u7862780/result/analysis_term/04_VEP_M2/MDAMB231_doxR_vs_parent/MDAMB231_doxR_vs_parent.vep.vcf
+++ sed 's/\t$//'
+++ tr '\n' '\t'
+++ cut -f 2
++ echo -e 'CHROM\tPOS\tREF\tALT\tFILTER\tDP\tAllele	Consequence	IMPACT	SYMBOL	Gene	Feature_type	Feature	BIOTYPE	EXON	INTRON	HGVSc	HGVSp	cDNA_position	CDS_position	Protein_position	Amino_acids	Codons	Existing_variation	DISTANCE	STRAND	FLAGS	SYMBOL_SOURCE	HGNC_ID	SIFT	PolyPhen	HGVS_OFFSET	gnomADe_AF	gnomADe_AFR_AF	gnomADe_AMR_AF	gnomADe_ASJ_AF	gnomADe_EAS_AF	gnomADe_FIN_AF	gnomADe_NFE_AF	gnomADe_OTH_AF	gnomADe_SAS_AF	gnomADg_AF	gnomADg_AFR_AF	gnomADg_AMI_AF	gnomADg_AMR_AF	gnomADg_ASJ_AF	gnomADg_EAS_AF	gnomADg_FIN_AF	gnomADg_MID_AF	gnomADg_NFE_AF	gnomADg_OTH_AF	gnomADg_SAS_AF	CLIN_SIG	SOMATIC	PHENO'
+${BCFTOOLS} +split-vep \
+    -f '%CHROM\t%POS\t%REF\t%ALT\t%FILTER\t%DP\t%CSQ\n' \
+    -A tab \
+    ${OUT_DIR}/${comparison_id}.vep.vcf \
+    >> ${OUT_DIR}/${comparison_id}.vep.tsv
++ /opt/ohpc/Taiwania3/pkg/biology/BCFtools/bcftools_v1.13/bin/bcftools +split-vep -f '%CHROM\t%POS\t%REF\t%ALT\t%FILTER\t%DP\t%CSQ\n' -A tab /work/u7862780/result/analysis_term/04_VEP_M2/MDAMB231_doxR_vs_parent/MDAMB231_doxR_vs_parent.vep.vcf
+echo "TSV generation: Done $(date '+%Y-%m-%d %H:%M:%S')"
+++ date '+%Y-%m-%d %H:%M:%S'
++ echo 'TSV generation: Done 2026-05-20 11:48:58'
+# Output: MDAMB231_doxR_vs_parent.vep.tsv
+# Fields include: Gene, SYMBOL, Consequence, IMPACT, HGVSc, HGVSp,
+#   Existing_variation, SIFT, PolyPhen, gnomADe_AF, gnomADg_AF, and more.
+
+echo "Finished: $(date '+%Y-%m-%d %H:%M:%S')"
+++ date '+%Y-%m-%d %H:%M:%S'
++ echo 'Finished: 2026-05-20 11:48:58'

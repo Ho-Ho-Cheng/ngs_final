@@ -1,0 +1,9 @@
+[02_VC_M2_raw] Comparison: T47D_doxR_vs_parent
+  normal : T47D_parent
+  tumor  : T47D_doxR
+Start: 2026-05-20 00:27:52
+Mutect2: Start 2026-05-20 00:27:53
+Tool returned:
+SUCCESS
+Mutect2: Done 2026-05-20 04:14:13
+Finished: 2026-05-20 04:14:13

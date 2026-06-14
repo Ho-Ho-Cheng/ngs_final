@@ -1,0 +1,15 @@
+filter_level	overlap_group	n_variants	description
+exploratory	shared_3way	747	Present in all 3 cell lines
+exploratory	T47D_JIMT1_only	1433	Present in T47D and JIMT1 only
+exploratory	T47D_MDAMB231_only	1384	Present in T47D and MDAMB231 only
+exploratory	JIMT1_MDAMB231_only	1425	Present in JIMT1 and MDAMB231 only
+exploratory	T47D_only	13444	T47D-specific
+exploratory	JIMT1_only	13883	JIMT1-specific
+exploratory	MDAMB231_only	14883	MDAMB231-specific
+coding_loose	shared_3way	86	Present in all 3 cell lines
+coding_loose	T47D_JIMT1_only	145	Present in T47D and JIMT1 only
+coding_loose	T47D_MDAMB231_only	122	Present in T47D and MDAMB231 only
+coding_loose	JIMT1_MDAMB231_only	134	Present in JIMT1 and MDAMB231 only
+coding_loose	T47D_only	769	T47D-specific
+coding_loose	JIMT1_only	762	JIMT1-specific
+coding_loose	MDAMB231_only	753	MDAMB231-specific

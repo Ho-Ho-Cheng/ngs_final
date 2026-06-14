@@ -1,0 +1,13 @@
+[01_ALN] Sample: MDAMB231_parent
+Start: 2026-05-19 21:11:32
+BWA-MEM: Start 2026-05-19 21:11:33
+BWA-MEM: Done 2026-05-19 23:32:22
+samtools view: Start 2026-05-19 23:32:22
+samtools view: Done 2026-05-19 23:38:22
+samtools sort: Start 2026-05-19 23:38:22
+samtools sort: Done 2026-05-19 23:46:10
+samtools index: Start 2026-05-19 23:46:10
+samtools index: Done 2026-05-19 23:46:34
+MarkDuplicates: Start 2026-05-19 23:46:34
+MarkDuplicates: Done 2026-05-20 00:09:53
+Finished: 2026-05-20 00:09:53

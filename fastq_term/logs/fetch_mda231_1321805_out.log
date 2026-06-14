@@ -1,0 +1,27 @@
+===== Start: 2026-05-19 17:02:14 =====
+
+"fasterq-dump" version 2.11.1
+
+
+
+===== [RUN] SRR33139369: 2026-05-19 17:02:14 =====
+[INFO] 找到 SRA: /work/u7862780/result/fastq_term/sra/SRR33139369/SRR33139369.sra
+[INFO] fasterq-dump SRR33139369
+[INFO] gzip FASTQ
+[DONE] SRR33139369: 2026-05-19 17:54:28
+-rw-r--r-- 1 u7862780 ACD114093 3.1G May 19 17:04 /work/u7862780/result/fastq_term/fastq/SRR33139369_1.fastq.gz
+-rw-r--r-- 1 u7862780 ACD114093 3.2G May 19 17:04 /work/u7862780/result/fastq_term/fastq/SRR33139369_2.fastq.gz
+
+===== [RUN] SRR33139370: 2026-05-19 17:54:29 =====
+[INFO] 找到 SRA: /work/u7862780/result/fastq_term/sra/SRR33139370/SRR33139370.sra
+[INFO] fasterq-dump SRR33139370
+[INFO] gzip FASTQ
+[DONE] SRR33139370: 2026-05-19 18:58:43
+-rw-r--r-- 1 u7862780 ACD114093 3.7G May 19 17:56 /work/u7862780/result/fastq_term/fastq/SRR33139370_1.fastq.gz
+-rw-r--r-- 1 u7862780 ACD114093 3.9G May 19 17:56 /work/u7862780/result/fastq_term/fastq/SRR33139370_2.fastq.gz
+
+===== 全部完成: 2026-05-19 18:58:43 =====
+-rw-r--r-- 1 u7862780 ACD114093 3.1G May 19 17:04 /work/u7862780/result/fastq_term/fastq/SRR33139369_1.fastq.gz
+-rw-r--r-- 1 u7862780 ACD114093 3.2G May 19 17:04 /work/u7862780/result/fastq_term/fastq/SRR33139369_2.fastq.gz
+-rw-r--r-- 1 u7862780 ACD114093 3.7G May 19 17:56 /work/u7862780/result/fastq_term/fastq/SRR33139370_1.fastq.gz
+-rw-r--r-- 1 u7862780 ACD114093 3.9G May 19 17:56 /work/u7862780/result/fastq_term/fastq/SRR33139370_2.fastq.gz

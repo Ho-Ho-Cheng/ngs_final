@@ -1,0 +1,4 @@
+cell_line	n_variants_exploratory	n_variants_coding_loose	n_genes_exploratory	n_genes_coding_loose	n_PASS_variants_exploratory	n_PASS_variants_coding_loose	n_nonPASS_variants_exploratory	n_nonPASS_variants_coding_loose
+T47D	17008	1122	8803	847	488	19	16520	1103
+JIMT1	17488	1127	9016	883	764	38	16724	1089
+MDAMB231	18439	1095	9398	854	736	25	17703	1070

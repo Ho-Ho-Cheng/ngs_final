@@ -1,0 +1,18 @@
+[06_overlap / pathway_level]  (manual exploratory tagging)
+  Input  : /work/u7862780/result/analysis_term/06_overlap/gene_level/gene_presence_absence_matrix.tsv
+  OutDir : /work/u7862780/result/analysis_term/06_overlap/pathway_level
+  Pathways defined: 7
+  Loaded matrix: 18,772 genes
+  [1] pathway_summary_manual :      9 rows -> pathway_summary_manual.tsv
+  [2] pathway_count_summary  :      7 rows -> pathway_count_summary.tsv
+
+  Per-pathway counts:
+    DNA_damage_response_repair     total=   0  2+=   0  3 =   0
+    apoptosis                      total=   0  2+=   0  3 =   0
+    cell_cycle                     total=   1  2+=   0  3 =   0
+    drug_transport_ABC             total=   4  2+=   2  3 =   1
+    oxidative_stress               total=   2  2+=   0  3 =   0
+    p53_signaling                  total=   1  2+=   1  3 =   0
+    PI3K_AKT_MAPK                  total=   1  2+=   1  3 =   0
+
+Done.

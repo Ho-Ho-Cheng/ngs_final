@@ -1,0 +1,36 @@
+===== check_prefetch: 2026-05-19 17:22:31 =====
+SRR list: /work/u7862780/result/fastq_term/srr_list.txt
+
+[FETCH] SRR33139363 — running prefetch...
+
+2026-05-19T09:22:34 prefetch.2.11.1: 1) Downloading 'SRR33139363'...
+2026-05-19T09:22:34 prefetch.2.11.1 warn: lock exists while copying file - Lock file /work/u7862780/result/fastq_term/sra/SRR33139363/SRR33139363.sra.lock exists: download canceled
+2026-05-19T09:22:34 prefetch.2.11.1: 1) failed to download 'SRR33139363': RC(rcExe,rcFile,rcCopying,rcLock,rcExists)
+[FETCH] SRR33139364 — running prefetch...
+
+2026-05-19T09:22:36 prefetch.2.11.1: 1) Downloading 'SRR33139364'...
+2026-05-19T09:22:36 prefetch.2.11.1:  Downloading via HTTPS...
+2026-05-19T09:27:29 prefetch.2.11.1:  HTTPS download succeed
+2026-05-19T09:27:43 prefetch.2.11.1:  'SRR33139364' is valid
+2026-05-19T09:27:43 prefetch.2.11.1: 1) 'SRR33139364' was downloaded successfully
+2026-05-19T09:27:43 prefetch.2.11.1: 'SRR33139364' has 0 unresolved dependencies
+[FETCH] SRR33139366 — running prefetch...
+
+2026-05-19T09:27:45 prefetch.2.11.1: 1) Downloading 'SRR33139366'...
+2026-05-19T09:27:45 prefetch.2.11.1:  Downloading via HTTPS...
+2026-05-19T09:32:15 prefetch.2.11.1:  HTTPS download succeed
+2026-05-19T09:32:31 prefetch.2.11.1:  'SRR33139366' is valid
+2026-05-19T09:32:31 prefetch.2.11.1: 1) 'SRR33139366' was downloaded successfully
+2026-05-19T09:32:31 prefetch.2.11.1: 'SRR33139366' has 0 unresolved dependencies
+[FETCH] SRR33139367 — running prefetch...
+
+2026-05-19T09:32:34 prefetch.2.11.1: 1) Downloading 'SRR33139367'...
+2026-05-19T09:32:34 prefetch.2.11.1:  Downloading via HTTPS...
+2026-05-19T09:38:01 prefetch.2.11.1:  HTTPS download succeed
+2026-05-19T09:38:15 prefetch.2.11.1:  'SRR33139367' is valid
+2026-05-19T09:38:15 prefetch.2.11.1: 1) 'SRR33139367' was downloaded successfully
+2026-05-19T09:38:15 prefetch.2.11.1: 'SRR33139367' has 0 unresolved dependencies
+[OK]    SRR33139369 — 4.0G — already in sra/
+[OK]    SRR33139370 — 4.9G — already in sra/
+
+===== 完成: 2026-05-19 17:38:15 =====

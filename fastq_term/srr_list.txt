@@ -1,0 +1,14 @@
+# SRR 編號清單，一行一個
+# '#' 開頭的行會被略過
+
+# ---- T-47D doxorubicin resistance ----
+SRR33139363
+SRR33139364
+
+# ---- JIMT-1 doxorubicin resistance ----
+SRR33139366
+SRR33139367
+
+# ---- MDA-MB-231 doxorubicin resistance ----
+SRR33139369
+SRR33139370

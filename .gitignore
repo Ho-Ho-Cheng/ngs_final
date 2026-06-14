@@ -1,0 +1,22 @@
+# Raw sequencing data
+*.fastq.gz
+*.sra
+
+# Alignment files
+*.bam
+*.sam
+*.bai
+
+# Compressed VCF
+*.vcf.gz
+*.vcf.gz.tbi
+
+# Large VEP / filter outputs (>40MB)
+*.vep.vcf
+*.vep.tsv
+*.all_annotated.tsv
+*.exploratory.tsv
+
+# Python cache
+__pycache__/
+*.pyc

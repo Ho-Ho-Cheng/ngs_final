@@ -1,0 +1,10 @@
+pathway	gene	T47D	JIMT1	MDAMB231	n_cell_lines
+cell_cycle	E2F2	0	1	0	1
+drug_transport_ABC	ABCB11	0	0	1	1
+drug_transport_ABC	ABCC2	1	1	0	2
+drug_transport_ABC	SLC22A3	1	1	1	3
+drug_transport_ABC	SLCO1B1	1	0	0	1
+oxidative_stress	GSTA2	1	0	0	1
+oxidative_stress	TXNRD1	0	1	0	1
+p53_signaling	PERP	1	1	0	2
+PI3K_AKT_MAPK	NRAS	0	1	1	2

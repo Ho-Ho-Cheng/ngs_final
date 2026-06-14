@@ -1,0 +1,12 @@
+[05_candidate_filter] Comparison: JIMT1_doxR_vs_parent
+  Input : /work/u7862780/result/analysis_term/04_VEP_M2/JIMT1_doxR_vs_parent/JIMT1_doxR_vs_parent.vep.tsv
+  OutDir: /work/u7862780/result/analysis_term/05_candidate_filter/JIMT1_doxR_vs_parent
+  Loaded 17,488 rows x 55 columns
+  FILTER column: OK
+  Cols: CHROM=CHROM, CONS=Consequence, SYMBOL=yes, Gene=yes, IMPACT=yes
+  [1] all_annotated   :   17,488 rows -> JIMT1_doxR_vs_parent.all_annotated.tsv
+  [2] exploratory     :   17,488 rows -> JIMT1_doxR_vs_parent.exploratory.tsv
+  [3] coding_loose    :    1,127 rows -> JIMT1_doxR_vs_parent.coding_loose.tsv
+  [4] gene_list.expl. :    9,035 genes -> JIMT1_doxR_vs_parent.gene_list.exploratory.txt
+  [5] gene_list.cod.  :      748 genes -> JIMT1_doxR_vs_parent.gene_list.coding_loose.txt
+Done.

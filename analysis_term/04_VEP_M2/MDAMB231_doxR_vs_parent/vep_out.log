@@ -1,0 +1,9 @@
+[04_VEP_M2] Comparison: MDAMB231_doxR_vs_parent
+Start: 2026-05-20 11:47:03
+bcftools norm: Start 2026-05-20 11:47:04
+bcftools norm: Done 2026-05-20 11:47:04
+VEP: Start 2026-05-20 11:47:04
+VEP: Done 2026-05-20 11:48:57
+TSV generation: Start 2026-05-20 11:48:57
+TSV generation: Done 2026-05-20 11:48:58
+Finished: 2026-05-20 11:48:58
