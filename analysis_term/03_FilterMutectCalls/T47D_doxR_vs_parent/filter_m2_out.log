@@ -1,7 +1,0 @@
-[03_FilterMutectCalls] Comparison: T47D_doxR_vs_parent
-Start: 2026-05-20 10:15:19
-FilterMutectCalls: Start 2026-05-20 10:15:19
-FilterMutectCalls: Done 2026-05-20 10:15:30
-bcftools PASS-only: Start 2026-05-20 10:15:30
-bcftools PASS-only: Done 2026-05-20 10:15:30
-Finished: 2026-05-20 10:15:30

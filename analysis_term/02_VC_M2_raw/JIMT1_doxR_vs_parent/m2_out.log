@@ -1,9 +1,0 @@
-[02_VC_M2_raw] Comparison: JIMT1_doxR_vs_parent
-  normal : JIMT1_parent
-  tumor  : JIMT1_doxR
-Start: 2026-05-20 00:27:52
-Mutect2: Start 2026-05-20 00:27:53
-Tool returned:
-SUCCESS
-Mutect2: Done 2026-05-20 04:38:40
-Finished: 2026-05-20 04:38:40
